@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-// Custom hook để cung cấp thời gian hiện tại, cập nhật mỗi giây kể từ thời điểm component được mount
+// Custom hook to get the current time and update it every second
 export const useTime = () => {
   const [now, setNow] = useState(new Date());
 
