@@ -34,7 +34,7 @@ const ClockCard = ({ city, timezone, onDelete }: Props) => {
     return () => clearInterval(interval);
   }, [timezone]);
 
-  // Kích hoạt hiệu ứng xóa và gọi onDelete sau khi hiệu ứng kết thúc
+  // Xử lý xóa timezone với hiệu ứng chuyển động
   const handleDelete = () => {
     setIsRemoving(true);
 
