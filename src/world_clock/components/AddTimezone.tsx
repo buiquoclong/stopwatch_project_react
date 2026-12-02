@@ -3,7 +3,7 @@ import "./Components.css";
 type Props = {
   onAdd: (tz: { city: string; tz: string }) => void;
 };
-
+// Component hiển thị danh sách các timezone có thể thêm vào danh sách
 const AddTimezone = ({ onAdd }: Props) => {
   return (
     <div className="add-timezone">
