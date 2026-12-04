@@ -13,7 +13,7 @@ const ClockCard = ({ city, timezone, onDelete }: Props) => {
   const [isRemoving, setIsRemoving] = useState(false);
 
   useEffect(() => {
-    // Cập nhật thời gian hiện tại theo timezone được truyền vào component
+    // Cập nhật thời gian mỗi giây
     const updateTime = () => {
       const now = new Date();
 
