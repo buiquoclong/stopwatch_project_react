@@ -7,7 +7,7 @@ type Props = {
   onDelete: () => void;
 };
 
-// Component hiển thị thông tin thời gian của một timezone cụ thể
+// Component hiển thị thông tin về một timezone cụ thể, bao gồm tên thành phố, timezone và thời gian hiện tại. Người dùng có thể xóa timezone khỏi danh sách.
 const ClockCard = ({ city, timezone, onDelete }: Props) => {
   const [time, setTime] = useState<string>("");
   const [isRemoving, setIsRemoving] = useState(false);
