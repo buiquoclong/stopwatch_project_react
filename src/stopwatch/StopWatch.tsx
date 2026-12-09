@@ -43,7 +43,7 @@ const StopWatch = () => {
     setLaps((prev) => [time, ...prev]);
   };
 
-  // Đảm bảo các giá trị thời gian luôn hiển thị đủ 2 chữ số
+  // Hàm tiện ích để định dạng số thành chuỗi có 2 chữ số, thêm số 0 vào đầu nếu cần
   const pad = (num: number): string => String(num).padStart(2, "0");
 
   const milliseconds = Math.floor((time % 1000) / 10);
