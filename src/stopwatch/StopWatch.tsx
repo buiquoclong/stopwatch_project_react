@@ -8,7 +8,7 @@ const StopWatch = () => {
 
   const intervalRef = useRef<number | null>(null);
 
-  // Chức năng bắt đầu đồng hồ, nếu đồng hồ đang chạy thì không làm gì cả. Khi bắt đầu, lưu thời gian hiện tại trừ đi thời gian đã chạy trước đó để tính toán thời gian chính xác.
+  // Chức nắng bắt đầu và chạy đồng hồ, nếu đồng hồ đang chạy thì không làm gì cả
   const start = useCallback(() => {
     if (isRunning) return;
 
