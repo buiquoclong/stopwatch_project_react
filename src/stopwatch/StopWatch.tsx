@@ -30,7 +30,7 @@ const StopWatch = () => {
     setIsRunning(false);
   }, []);
 
-  // Đặt lại đồng hồ về 0, dừng interval và xóa toàn bộ danh sách lap
+  // Chức năng reset đồng hồ về 0 và xóa danh sách lap, đồng thời dừng đồng hồ nếu đang chạy
   const reset = () => {
     stop();
     setTime(0);
