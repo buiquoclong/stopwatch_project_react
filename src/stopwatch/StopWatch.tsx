@@ -43,7 +43,6 @@ const StopWatch = () => {
     setLaps((prev) => [time, ...prev]);
   };
 
-  // Hàm pad để định dạng số thành chuỗi có ít nhất 2 ký tự, thêm số 0 vào đầu nếu cần
   const pad = (num: number): string => String(num).padStart(2, "0");
 
   const milliseconds = Math.floor((time % 1000) / 10);
