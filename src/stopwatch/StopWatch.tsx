@@ -49,7 +49,7 @@ const StopWatch = () => {
   const seconds = Math.floor((time / 1000) % 60);
   const minutes = Math.floor(time / 60000);
 
-  // Sử dụng useEffect để lắng nghe sự kiện nhấn phím Space, nếu đồng hồ đang chạy thì dừng, nếu đồng hồ đang dừng thì bắt đầu chạy
+  // Chức năng lắng nghe sự kiện nhấn phím Space để bắt đầu hoặc dừng đồng hồ, nếu đồng hồ đang chạy thì dừng, nếu đồng hồ đang dừng thì bắt đầu
   useEffect(() => {
     const handleKeyDown = (e: KeyboardEvent) => {
       if (e.code === "Space") {
