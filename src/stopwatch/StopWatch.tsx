@@ -37,7 +37,7 @@ const StopWatch = () => {
     setLaps([]);
   };
 
-  // Chức năng lưu lại thời gian hiện tại vào danh sách lap, nếu đồng hồ đang chạy thì mới lưu
+  // Chức năng lưu lại thời gian hiện tại vào danh sách lap, nếu đồng hồ đang chạy thì lưu lại thời gian hiện tại vào danh sách lap
   const lap = () => {
     if (!isRunning) return;
     setLaps((prev) => [time, ...prev]);
