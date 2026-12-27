@@ -21,7 +21,7 @@ const StopWatch = () => {
     }, 10);
   }, [isRunning, time]);
 
-  // Chức năng dừng đồng hồ, nếu đồng hồ đang chạy thì dừng interval và cập nhật trạng thái isRunning
+  // Thiet lập chức năng dừng đồng hồ, nếu đồng hồ đang chạy thì dừng interval và cập nhật trạng thái isRunning
   const stop = useCallback(() => {
     if (intervalRef.current !== null) {
       clearInterval(intervalRef.current);
