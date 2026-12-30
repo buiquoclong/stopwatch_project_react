@@ -8,7 +8,7 @@ const StopWatch = () => {
 
   const intervalRef = useRef<number | null>(null);
 
-  // Thiet lập chức năng bắt đầu đồng hồ, nếu đồng hồ đang chạy thì không làm gì cả, nếu chưa chạy thì bắt đầu interval và cập nhật trạng thái isRunning
+  // Thiết lập chức năng bắt đầu đồng hồ, nếu đồng hồ đang chạy thì không làm gì cả, nếu chưa chạy thì bắt đầu interval và cập nhật trạng thái isRunning
   const start = useCallback(() => {
     if (isRunning) return;
 
@@ -21,7 +21,7 @@ const StopWatch = () => {
     }, 10);
   }, [isRunning, time]);
 
-  // Thiet lập chức năng dừng đồng hồ, nếu đồng hồ đang chạy thì dừng interval và cập nhật trạng thái isRunning
+  // Thiết lập chức năng dừng đồng hồ, nếu đồng hồ đang chạy thì dừng interval và cập nhật trạng thái isRunning
   const stop = useCallback(() => {
     if (intervalRef.current !== null) {
       clearInterval(intervalRef.current);
@@ -30,7 +30,7 @@ const StopWatch = () => {
     setIsRunning(false);
   }, []);
 
-  // Chức năng reset đồng hồ về 0 và xóa danh sách lap, đồng thời dừng đồng hồ nếu đang chạy
+  // Thiết lập chức năng reset đồng hồ, dừng đồng hồ nếu đang chạy, đặt lại thời gian về 0 và xóa danh sách lap
   const reset = () => {
     stop();
     setTime(0);
